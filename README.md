@@ -2,6 +2,8 @@
 
 TryAllAPI 系统公告最近发布了一条「模型上架：gemini-helium」。打开 [模型广场](https://tryallapi.com/pricing) 搜索 `gemini-helium`，已经能看到这个模型的卡片，点开详情可以查看接口和各分组价格。本文按 2026 年 12 月 21 日（北京时间）模型广场上的页面内容整理，价格之后如有调整，以你调用当天的页面为准。
 
+> 📊 **实测汇总**：本文模型 `gemini-helium` 的实时价格、分组倍率与模型广场实操截图核验见 [tryallapi-hub 专页](https://xianyu110.github.io/tryallapi-hub/models/gemini-helium.html)；全部 278 个在架模型目录见 [全模型实测汇总](https://xianyu110.github.io/tryallapi-hub/)。
+
 ![TryAllAPI 系统公告：模型上架：gemini-helium](https://upload.maynor1024.live/file/1797784599837_00-announcement.png)
 
 ## gemini-helium 是什么
